@@ -1,0 +1,5 @@
+name: data_platform
+version: '0.1.0'
+config-version: 2
+profile: data_platform
+model-paths: ['models']
